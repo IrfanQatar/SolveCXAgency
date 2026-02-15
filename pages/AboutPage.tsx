@@ -13,7 +13,7 @@ const PageHeader = () => (
 );
 
 const teamMembers = [
-    { name: 'John Doe', role: 'CEO & Founder', imageUrl: 'https://picsum.photos/seed/ceo/400/400' },
+    { name: 'Malik Irfan', role: 'CEO & Founder', imageUrl: 'https://picsum.photos/seed/ceo/400/400' },
     { name: 'Jane Smith', role: 'Head of AI Development', imageUrl: 'https://picsum.photos/seed/ai-head/400/400' },
     { name: 'Sam Wilson', role: 'Lead CCaaS Architect', imageUrl: 'https://picsum.photos/seed/architect/400/400' },
     { name: 'Emily Brown', role: 'Director of Customer Success', imageUrl: 'https://picsum.photos/seed/success/400/400' },
